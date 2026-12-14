@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "momo",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bank-db",
+      "migrations_dir": "migrations","database_id": "6650d3bb-18d0-4b85-b0f4-b12c018b8d6a"
+    }
+  ]
+}
